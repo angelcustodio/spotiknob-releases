@@ -39,6 +39,21 @@ Hold **Fn** and turn the top dial to reach **Spotify**.
   - **Envelope**: the loudness of the last few seconds as a mirrored wave.
 
   After the Knob1 is switched off, it starts again with Today.
+
+  <table>
+    <tr>
+      <td align="center"><img src="media/style-today.png" width="150" alt="Today: the play symbol, with Massive Attack - Teardrop"></td>
+      <td align="center"><img src="media/style-ambient.png" width="150" alt="Ambient: soft orange bars behind the cover, with Portishead - Roads"></td>
+      <td align="center"><img src="media/style-equalizer.png" width="150" alt="Equalizer: 12 bars with peak markers, with Eminem - Lose Yourself"></td>
+      <td align="center"><img src="media/style-envelope.png" width="150" alt="Envelope: a mirrored orange wave, with Linkin Park - One More Light"></td>
+    </tr>
+    <tr>
+      <td align="center"><b>Today</b><br><sub>Massive Attack – Teardrop</sub></td>
+      <td align="center"><b>Ambient</b><br><sub>Portishead – Roads</sub></td>
+      <td align="center"><b>Equalizer</b><br><sub>Eminem – Lose Yourself</sub></td>
+      <td align="center"><b>Envelope</b><br><sub>Linkin Park – One More Light</sub></td>
+    </tr>
+  </table>
 - **Spotify splash**: the Spotify logo with the version number, shown for a moment each time you open the
   screen and whenever nothing is playing.
 - Every change of screen or style fades in and out.
