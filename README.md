@@ -103,7 +103,10 @@ The Spotiknob menu shows:
   Previous and Play/Pause keys.
 - **Setup**, to open the guide again.
 - **Open at Login**, ticked when Spotiknob opens by itself.
-- **Check for updates**, and **Re-install on Knob1** to add the Spotify screen to the Knob1 again.
+- **Check for updates**.
+- **Re-install on Knob1**, to add the Spotify screen to the Knob1 again. While it works, the item reads
+  **Installing…**. If the Knob1 isn't on its Home screen, a line right below asks you to select it, and the
+  install starts as soon as you do.
 - **Quit**.
 
 <br clear="right">
