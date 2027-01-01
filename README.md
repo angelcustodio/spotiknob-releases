@@ -14,7 +14,7 @@
     <img src="media/spotiknob-screen.png" width="200" alt="The Spotify screen on the Knob1, showing the Equalizer sound style">
   </a>
   <br>
-  <sub><a href="media/spotiknob-demo.mp4">▶ Watch the 30-second demo</a>: a song playing through every sound style, rendered pixel for pixel from the screen app at 60 fps. The cover is a stand-in.</sub>
+  <sub><a href="media/spotiknob-demo.mp4">▶ Watch the 30-second demo</a>: a song playing through every sound style, rendered pixel for pixel from the screen app at 60 fps.</sub>
 </p>
 
 Spotiknob has two parts: a **screen app on the Knob1** and a **companion app for macOS** that installs it
