@@ -15,7 +15,9 @@ and keeps it up to date with Spotify.
 Here is a 30-second demo: songs playing through every sound style, rendered pixel for pixel from the screen
 app at 60 fps.
 
-[▶ Watch the demo](media/spotiknob-demo.mp4)
+
+https://github.com/user-attachments/assets/1b2022a5-2b7e-4824-9b4d-6110c30363c0
+
 
 ## On the Knob1: the Spotify screen
 
