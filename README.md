@@ -110,3 +110,16 @@ Spotiknob then walks you through the rest.
 
 Spotiknob checks for new versions once a day. When one is out, the menu shows **Update to X.Y.Z**: click it
 to install and relaunch. **Check for updates** checks right away.
+
+## Legal
+
+Spotiknob is a personal project, made out of admiration for Work Louder and the Knob1. It is not affiliated
+with, endorsed by or sponsored by Work Louder or Spotify.
+
+Work Louder and Knob1 are trademarks of Work Louder. Spotify and the Spotify logo are trademarks of Spotify AB.
+The album covers in the images and the demo video belong to their respective rights holders and are shown
+only to illustrate the app.
+
+Copyright © 2026–2027 Angel Custodio. All rights reserved. Spotiknob is protected by copyright: you may
+download and use it for your own personal use, but not copy, modify, sell or redistribute it. Spotiknob is
+provided as is, without any warranty.
