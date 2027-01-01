@@ -12,8 +12,7 @@
 Spotiknob has two parts: a **screen app on the Knob1**, and a **companion app for macOS** that installs it
 and keeps it up to date with Spotify.
 
-Here is a 30-second demo: songs playing through every sound style, rendered pixel for pixel from the screen
-app at 60 fps.
+Here is a 30-second demo of the screen app on a Knob1: songs playing through every sound style, at 60 fps.
 
 
 
