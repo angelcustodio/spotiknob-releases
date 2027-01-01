@@ -16,7 +16,9 @@ Here is a 30-second demo: songs playing through every sound style, rendered pixe
 app at 60 fps.
 
 
-https://github.com/user-attachments/assets/1b2022a5-2b7e-4824-9b4d-6110c30363c0
+
+https://github.com/user-attachments/assets/3b3617a2-c56e-467f-a58c-0a1ef750e35b
+
 
 
 ## On the Knob1: the Spotify screen
