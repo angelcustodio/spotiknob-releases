@@ -75,7 +75,8 @@ The first time you open Spotiknob, a short guide walks you through four steps:
    - **Automation**, to read the current song from Spotify.
    - **Input Monitoring**, to reach the Knob1 over Bluetooth.
    - **System Audio Recording**, to hear Spotify for the sound styles.
-4. **How it works:** a summary of the controls, and the choice to open Spotiknob at login.
+4. **How it works:** a summary of the controls, and two choices: open Spotiknob at login, and open Spotify
+   from the Knob1.
 
 **Setup** in the menu opens the guide again.
 
@@ -86,13 +87,13 @@ The first time you open Spotiknob, a short guide walks you through four steps:
   </tr>
   <tr>
     <td><img src="media/setup-connect.png" width="400" alt="Setup guide, step 3: Connect to Spotify"></td>
-    <td><img src="media/setup-how-it-works.png" width="400" alt="Setup guide, step 4: How it works, with the Open at login option"></td>
+    <td><img src="media/setup-how-it-works.png" width="400" alt="Setup guide, step 4: How it works, with the Open at login and Open Spotify from Knob1 options"></td>
   </tr>
 </table>
 
 ### Menu bar
 
-<img src="media/menu.png" width="290" align="right" alt="The Spotiknob menu: the current song, the connection, listening stats, Setup, Open at Login, Check for updates, Re-install on Knob1 and Quit">
+<img src="media/menu.png" width="290" align="right" alt="The Spotiknob menu: the current song, the connection, listening stats, Setup, Open at Login, Open Spotify from Knob1, Check for updates, Re-install on Knob1 and Quit">
 
 The Spotiknob menu shows:
 
@@ -103,6 +104,8 @@ The Spotiknob menu shows:
   Previous and Play/Pause keys.
 - **Setup**, to open the guide again.
 - **Open at Login**, ticked when Spotiknob opens by itself.
+- **Open Spotify from Knob1**: when ticked and Spotify is closed, choosing the Spotify screen on the Knob1
+  opens Spotify on your Mac.
 - **Check for updates**.
 - **Re-install on Knob1**, to add the Spotify screen to the Knob1 again. While it works, the item reads
   **Installing…**. If the Knob1 isn't on its Home screen, a line right below asks you to select it, and the
